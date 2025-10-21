@@ -1,0 +1,36 @@
+# config/strategies/arbitrage.yaml
+arbitrage:
+  enabled: true
+  min_profit_threshold: 0.005  # 0.5% minimum profit
+  max_position_size: 0.1       # 10% of portfolio per trade
+  max_slippage: 0.005          # 0.5% maximum slippage
+  min_volume: 10000            # $10k minimum volume
+  max_execution_time: 30       # 30 seconds maximum execution time
+  
+  monitored_pairs:
+    - "ETH/USDT"
+    - "BTC/USDT" 
+    - "BNB/USDT"
+    - "SOL/USDT"
+    - "AVAX/USDT"
+    - "MATIC/USDT"
+    - "DOT/USDT"
+    - "LINK/USDT"
+    - "UNI/USDT"
+    - "AAVE/USDT"
+  
+  triangular_pairs:
+    - ["USDT", "ETH", "BTC"]
+    - ["USDT", "BTC", "ETH"]
+    - ["USDT", "BNB", "BTC"]
+    - ["USDT", "SOL", "ETH"]
+    - ["ETH", "USDT", "BTC"]
+    - ["ETH", "BTC", "USDT"]
+    - ["BTC", "USDT", "ETH"]
+    - ["BTC", "ETH", "USDT"]
+  
+  risk_parameters:
+    max_concurrent_trades: 3
+    daily_loss_limit: 0.05     # 5% daily loss limit
+    min_time_between_trades: 2 # 2 seconds between trades
+    emergency_timeout: 60      # 60 seconds emergency timeout

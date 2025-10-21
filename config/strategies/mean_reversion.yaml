@@ -1,0 +1,8 @@
+# config/strategies/mean_reversion.yaml
+enabled: true
+lookback_period: 20
+z_score_threshold: 2.0
+rsi_period: 14
+rsi_oversold: 30.0
+rsi_overbought: 70.0
+position_size: 0.1

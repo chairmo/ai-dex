@@ -1,0 +1,21 @@
+# Development environment configuration
+extends: base
+
+environment: development
+
+logging:
+  level: DEBUG
+  file: "logs/development.log"
+
+trading:
+  enabled: true
+  paper_trading: true
+  check_interval: 30
+
+blockchain:
+  network: sepolia
+  rpc_url: "https://sepolia.infura.io/v3/your-project-id"
+  confirmation_blocks: 1
+
+monitoring:
+  alert_enabled: false

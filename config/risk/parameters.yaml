@@ -1,0 +1,7 @@
+# config/risk/parameters.yaml
+max_portfolio_risk: 0.02
+max_position_size: 0.1
+max_drawdown: 0.1
+stop_loss_pct: 0.05
+take_profit_pct: 0.1
+max_correlation: 0.7

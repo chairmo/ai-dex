@@ -1,0 +1,25 @@
+# config/networks/ethereum_mainnet.yaml
+name: "ethereum_mainnet"
+chain_id: 1
+rpc_url: "https://mainnet.infura.io/v3/your-project-id"
+explorer_url: "https://etherscan.io"
+native_currency:
+  name: "Ether"
+  symbol: "ETH"
+  decimals: 18
+
+dexes:
+  uniswap_v2:
+    router_address: "0x7a250d5630B4cF539739dF2C5dAcb4c659F2488D"
+    factory_address: "0x5C69bEe701ef814a2B6a3EDD4B1652CB9cc5aA6f"
+  uniswap_v3:
+    router_address: "0xE592427A0AEce92De3Edee1F18E0157C05861564"
+    factory_address: "0x1F98431c8aD98523631AE4a59f267346ea31F984"
+  sushiswap:
+    router_address: "0xd9e1cE17f2641f24aE83637ab66a2cca9C378B9F"
+    factory_address: "0xC0AEe478e3658e2610c5F7A4A2E1777cE9e4f2Ac"
+
+gas_settings:
+  max_priority_fee_per_gas: 2000000000
+  max_fee_per_gas: 30000000000
+  gas_limit: 300000
